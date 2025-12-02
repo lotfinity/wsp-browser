@@ -1,0 +1,12 @@
+{
+  "name": "multi-session-grid",
+  "version": "1.0.0",
+  "description": "Electron app showing four persistent BrowserViews in a 2x2 grid.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^32.0.0"
+  }
+}
